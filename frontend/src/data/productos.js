@@ -10,6 +10,10 @@ const productos = [
     precio: 89.9,
     descripcion: "Caja de 24 botellas",
     categoria: "Cervezas",
+    marca: "Backus",
+    stock: 0,
+    oferta: true,
+    rating: 4.8,
     imagen: cristal,
   },
   {
@@ -18,6 +22,10 @@ const productos = [
     precio: 92.5,
     descripcion: "Caja de 24 botellas",
     categoria: "Cervezas",
+    marca: "Backus",
+    stock: 18,
+    oferta: false,
+    rating: 4.8,
     imagen: pilsen,
   },
   {
@@ -26,6 +34,10 @@ const productos = [
     precio: 45,
     descripcion: "Pack de 12 botellas",
     categoria: "Gaseosas",
+    marca: "Coca-Cola",
+    stock: 40,
+    oferta: true,
+    rating: 4.8,
     imagen: cocaCola,
   },
   {
@@ -34,6 +46,10 @@ const productos = [
     precio: 48.9,
     descripcion: "Pack de 12 botellas",
     categoria: "Gaseosas",
+    marca: "Coca-Cola",
+    stock: 25,
+    oferta: false,
+    rating: 4.5,
     imagen: incaKola,
   },
 ];
